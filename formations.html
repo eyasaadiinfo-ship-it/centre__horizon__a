@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos formations – Centre Horizon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Logo du centre" width="40" height="40"> Centre Horizon</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="formations.html" class="actif">Nos formations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="banniere"><h1>Nos formations</h1><p>Choisissez le parcours qui correspond à vos objectifs.</p></section>
+  <main>
+    <section>
+      <h2 class="cache">Catalogue des formations</h2>
+      <div class="outils">
+        <input type="search" id="recherche" placeholder="Rechercher une formation…" aria-label="Rechercher une formation">
+        <div class="filtres" role="group" aria-label="Filtrer par niveau">
+          <button type="button" class="filtre actif" data-niveau="tous">Toutes</button>
+          <button type="button" class="filtre" data-niveau="Débutant">Débutant</button>
+          <button type="button" class="filtre" data-niveau="Intermédiaire">Intermédiaire</button>
+        </div>
+      </div>
+      <div class="grille">
+        <article class="carte" data-niveau="Débutant"><span class="icone">🌐</span><h3>Développement Web</h3><p>HTML, CSS, JavaScript : créez vos propres sites.</p><p class="duree">Durée : 3 mois</p><a class="lien-action" href="contact.html?formation=D%C3%A9veloppement%20Web">Demander des infos</a></article>
+        <article class="carte" data-niveau="Débutant"><span class="icone">🐍</span><h3>Programmation Python</h3><p>Les bases de la programmation avec un langage simple.</p><p class="duree">Durée : 2 mois</p><a class="lien-action" href="contact.html?formation=Programmation%20Python">Demander des infos</a></article>
+        <article class="carte" data-niveau="Intermédiaire"><span class="icone">🗄️</span><h3>Bases de données</h3><p>Modélisation, SQL et gestion de données.</p><p class="duree">Durée : 2 mois</p><a class="lien-action" href="contact.html?formation=Bases%20de%20donn%C3%A9es">Demander des infos</a></article>
+        <article class="carte" data-niveau="Intermédiaire"><span class="icone">🔒</span><h3>Cybersécurité</h3><p>Protéger les systèmes et les données.</p><p class="duree">Durée : 3 mois</p><a class="lien-action" href="contact.html?formation=Cybers%C3%A9curit%C3%A9">Demander des infos</a></article>
+        <article class="carte" data-niveau="Débutant"><span class="icone">🌍</span><h3>Réseaux informatiques</h3><p>Configuration et administration de réseaux locaux.</p><p class="duree">Durée : 2 mois</p><a class="lien-action" href="contact.html?formation=R%C3%A9seaux%20informatiques">Demander des infos</a></article>
+        <article class="carte" data-niveau="Débutant"><span class="icone">🎨</span><h3>Design graphique</h3><p>Identité visuelle, affiches et retouche d'images.</p><p class="duree">Durée : 1 mois</p><a class="lien-action" href="contact.html?formation=Design%20graphique">Demander des infos</a></article>
+      </div>
+      <p id="aucun" hidden>Aucune formation ne correspond à votre recherche.</p>
+    </section>
+    <section>
+      <h2>Tableau récapitulatif</h2>
+      <div class="table-zone">
+        <table>
+          <thead><tr><th>Formation</th><th>Durée</th><th>Niveau</th></tr></thead>
+          <tbody>
+            <tr data-niveau="Débutant"><td>Développement Web</td><td>3 mois</td><td><span class="badge debutant">Débutant</span></td></tr>
+            <tr data-niveau="Débutant"><td>Programmation Python</td><td>2 mois</td><td><span class="badge debutant">Débutant</span></td></tr>
+            <tr data-niveau="Intermédiaire"><td>Bases de données</td><td>2 mois</td><td><span class="badge inter">Intermédiaire</span></td></tr>
+            <tr data-niveau="Intermédiaire"><td>Cybersécurité</td><td>3 mois</td><td><span class="badge inter">Intermédiaire</span></td></tr>
+            <tr data-niveau="Débutant"><td>Réseaux informatiques</td><td>2 mois</td><td><span class="badge debutant">Débutant</span></td></tr>
+            <tr data-niveau="Débutant"><td>Design graphique</td><td>1 mois</td><td><span class="badge debutant">Débutant</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="pied">
+    <div class="pied-grille">
+      <div><h3>Centre Horizon</h3><p>Des formations courtes et pratiques pour réussir dans le numérique.</p></div>
+      <div><h3>Navigation</h3>
+        <ul><li><a href="index.html">Accueil</a></li><li><a href="apropos.html">À propos</a></li><li><a href="formations.html">Nos formations</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div><h3>Contact</h3><p>Rue de la République, Médenine</p><p>+216 92 594 590</p><p>eyasaadi.info@gmail.com</p></div>
+    </div>
+    <p class="copy">&copy; 2026 Centre Horizon. Tous droits réservés.</p>
+  </footer>
+  <script src="js/responsive.js" defer></script>
+</body>
+</html>

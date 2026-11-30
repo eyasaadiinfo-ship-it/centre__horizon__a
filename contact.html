@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Centre Horizon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Logo du centre" width="40" height="40"> Centre Horizon</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="formations.html">Nos formations</a></li>
+        <li><a href="contact.html" class="actif">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="banniere"><h1>Contactez-nous</h1><p>Une question ? Notre équipe vous répond sous 24 h.</p></section>
+  <main>
+    <section class="infos">
+      <h2 class="cache">Nos coordonnées</h2>
+      <article class="info"><span class="icone">📞</span><h3>Téléphone</h3><p>+216 92 594 590</p><a class="lien-action" href="tel:+21692594590">Appeler</a></article>
+      <article class="info"><span class="icone">✉️</span><h3>E-mail</h3><p>eyasaadi.info@gmail.com</p><a class="lien-action" href="mailto:eyasaadi.info@gmail.com">Écrire</a></article>
+      <article class="info"><span class="icone">📍</span><h3>Adresse</h3><p>Rue de la République, Médenine 4100</p><a class="lien-action" href="#carte">Voir la carte</a></article>
+      <article class="info"><span class="icone">🕘</span><h3>Horaires</h3><p>Lun – Ven : 8h – 17h<br>Samedi : 8h – 12h</p><span class="statut" id="statut">Horaires</span></article>
+    </section>
+    <div class="contact-layout">
+      <section class="formulaire">
+        <h2>Envoyer un message</h2>
+        <p class="champ-note">Les champs marqués d'un * sont obligatoires.</p>
+        <div class="confirmation" id="confirmation" role="status" hidden>✅ Merci ! Votre application de messagerie s'est ouverte : il suffit d'envoyer le message pour finaliser votre demande.</div>
+        <form id="form-contact" action="#" method="post">
+          <fieldset>
+            <legend>1. Vos informations</legend>
+            <div class="grille-champs">
+              <div class="champ"><label for="nom">Nom et prénom *</label><input type="text" id="nom" name="nom" required autocomplete="name"></div>
+              <div class="champ"><label for="email">E-mail *</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+              <div class="champ"><label for="tel">Téléphone</label><input type="tel" id="tel" name="tel" pattern="[0-9 +]{8,15}" autocomplete="tel"></div>
+              <div class="champ"><label for="formation">Formation concernée *</label>
+                <select id="formation" name="formation" required>
+                  <option value="">-- Choisir --</option>
+                  <option>Développement Web</option><option>Programmation Python</option>
+                  <option>Bases de données</option><option>Cybersécurité</option>
+                  <option>Réseaux informatiques</option><option>Design graphique</option>
+                  <option>Autre renseignement</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>2. Votre demande</legend>
+            <div class="champ"><label for="sujet">Sujet *</label><input type="text" id="sujet" name="sujet" required placeholder="Ex. : inscription à la prochaine session"></div>
+            <div class="champ"><label for="message">Message *</label><textarea id="message" name="message" rows="5" maxlength="500" required></textarea><span class="compteur" id="compteur">0 / 500</span></div>
+            <label class="case"><input type="checkbox" name="rappel"> Je souhaite être rappelé(e) par téléphone</label>
+          </fieldset>
+          <button type="submit" class="bouton">Envoyer le message</button>
+        </form>
+      </section>
+      <aside class="faq">
+        <h2>Questions fréquentes</h2>
+        <details><summary>Comment m'inscrire ?</summary><p>Envoyez le formulaire en choisissant la formation, ou appelez-nous : nous vous confirmons la prochaine session.</p></details>
+        <details><summary>Faut-il des prérequis ?</summary><p>Les formations de niveau Débutant n'exigent aucun prérequis. Les formations Intermédiaire demandent les bases correspondantes.</p></details>
+        <details><summary>Quelle est la durée d'une formation ?</summary><p>De 1 à 3 mois selon le programme. Les durées sont indiquées sur la page Nos formations.</p></details>
+        <details><summary>Un certificat est-il délivré ?</summary><p>Oui, une attestation de formation est remise à la fin de chaque parcours.</p></details>
+      </aside>
+    </div>
+    <section class="localisation" id="carte">
+      <h2>Notre localisation</h2>
+      <iframe title="Carte : Centre Horizon, Médenine" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=M%C3%A9denine%2C%20Tunisie&amp;output=embed"></iframe>
+    </section>
+  </main>
+  <footer class="pied">
+    <div class="pied-grille">
+      <div><h3>Centre Horizon</h3><p>Des formations courtes et pratiques pour réussir dans le numérique.</p></div>
+      <div><h3>Navigation</h3>
+        <ul><li><a href="index.html">Accueil</a></li><li><a href="apropos.html">À propos</a></li><li><a href="formations.html">Nos formations</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div><h3>Contact</h3><p>Rue de la République, Médenine</p><p>+216 92 594 590</p><p>eyasaadi.info@gmail.com</p></div>
+    </div>
+    <p class="copy">&copy; 2026 Centre Horizon. Tous droits réservés.</p>
+  </footer>
+  <script src="js/responsive.js" defer></script>
+</body>
+</html>
